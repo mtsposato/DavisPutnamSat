@@ -1,0 +1,4 @@
+(executable
+ (public_name DPSAT)
+ (name main)
+ (libraries DPSAT unix))

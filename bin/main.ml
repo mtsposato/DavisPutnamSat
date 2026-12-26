@@ -1,0 +1,1 @@
+let () = Unix.execvp "dune" [| "dune"; "utop" |]
